@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
+Sitemap: https://meowllluz.github.io/sitemap2.xml
 Sitemap: https://meowllluz.github.io/sitemap.xml
